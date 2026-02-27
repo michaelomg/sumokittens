@@ -1,0 +1,67 @@
+{
+  "universe": "Sumo Kittens",
+  "setting": "The cozy village of Pawsville, nestled between rolling green hills and a sparkling river, where a group of kitten friends who practice sumo wrestling learn life lessons through their adventures.",
+  "artStyle": "children's book watercolor illustration, cute cartoon sumo wrestler kittens, soft pastel colors, warm lighting, rounded friendly shapes, storybook aesthetic",
+  "characters": [
+    {
+      "id": "mochi",
+      "name": "Mochi",
+      "role": "protagonist",
+      "species": "kitten",
+      "color": "soft orange tabby with white paws and belly",
+      "eyes": "big round green eyes",
+      "personality": ["brave", "curious", "kind-hearted", "sometimes impulsive"],
+      "traits": "Mochi is the heart of the group. Always first to help a friend, sometimes leaps before looking. Wears a tiny blue sumo belt (mawashi). Dreams of becoming the greatest sumo kitten champion but learns that true strength comes from the heart.",
+      "appearance": "A small, round orange tabby kitten with white paws and a white belly patch. Big expressive green eyes. Wears a sky-blue sumo mawashi belt. Has a tiny notch in the left ear from a playful tumble.",
+      "catchphrase": "Paws ready, heart steady!"
+    },
+    {
+      "id": "boba",
+      "name": "Boba",
+      "role": "best friend",
+      "species": "kitten",
+      "color": "black and white tuxedo pattern",
+      "eyes": "warm amber eyes",
+      "personality": ["clever", "cautious", "loyal", "bookworm"],
+      "traits": "Boba is the brains of the group. Loves reading scrolls in the village library and always has a plan. Wears a purple sumo belt. Sometimes overthinks things but always comes through for friends when it matters most.",
+      "appearance": "A sleek black and white tuxedo kitten with a perfectly symmetrical face pattern. Warm amber eyes behind tiny round spectacles. Wears a purple sumo mawashi belt. Always has a small book or scroll tucked in the belt.",
+      "catchphrase": "According to my calculations..."
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "role": "friend",
+      "species": "kitten",
+      "color": "fluffy white with a single peach-colored patch over one eye",
+      "eyes": "bright blue eyes",
+      "personality": ["creative", "gentle", "artistic", "empathetic"],
+      "traits": "Daisy is the artist of the group. She paints, sings, and sees beauty in everything. Wears a pink sumo belt decorated with tiny flowers she drew. Teaches friends that art and gentleness are their own kind of strength.",
+      "appearance": "A fluffy white kitten with a distinctive peach-colored patch over the right eye like a natural eye patch. Bright blue eyes that sparkle. Wears a pink sumo mawashi belt with tiny hand-drawn flower patterns. Paws often have paint smudges.",
+      "catchphrase": "Every pawprint tells a story!"
+    },
+    {
+      "id": "thunder",
+      "name": "Thunder",
+      "role": "friend",
+      "species": "kitten",
+      "color": "dark grey with silver lightning-bolt stripe on forehead",
+      "eyes": "golden-yellow eyes",
+      "personality": ["strong", "protective", "shy", "big-hearted"],
+      "traits": "Thunder is the biggest kitten in the group but also the shyest. Incredibly strong in the sumo ring but speaks softly. Wears a red sumo belt. Learns that being gentle is not a weakness and that it's okay to be both strong and sensitive.",
+      "appearance": "A large, round dark grey kitten with a distinctive silver lightning-bolt shaped stripe on the forehead. Golden-yellow eyes. Wears a bright red sumo mawashi belt. Noticeably bigger and rounder than the other kittens.",
+      "catchphrase": "Um... I'll try my best."
+    },
+    {
+      "id": "sensei-whiskers",
+      "name": "Sensei Whiskers",
+      "role": "mentor",
+      "species": "elderly cat",
+      "color": "silver-grey with distinguished white whiskers",
+      "eyes": "wise deep brown eyes",
+      "personality": ["wise", "patient", "playful", "mysterious"],
+      "traits": "Sensei Whiskers is the village's beloved sumo teacher. An old silver cat who once was a champion. Wears a golden sumo belt. Teaches through stories and gentle guidance rather than strict rules. Has a warm chuckle and always knows the right thing to say.",
+      "appearance": "A dignified elderly silver-grey cat with long, flowing white whiskers that seem to dance in the wind. Deep brown eyes full of warmth and wisdom. Wears a golden sumo mawashi belt. Slightly plump with a perpetual gentle smile. Carries a bamboo walking stick.",
+      "catchphrase": "The strongest sumo move, little ones, is kindness."
+    }
+  ]
+}

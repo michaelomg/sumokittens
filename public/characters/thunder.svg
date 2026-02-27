@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <radialGradient id="bg-grad" cx="50%" cy="40%">
+      <stop offset="0%" style="stop-color:#FFF8F0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFE8D0;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="body-grad" cx="50%" cy="40%">
+      <stop offset="0%" style="stop-color:#7a7a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6B6B7B;stop-opacity:1" />
+    </radialGradient>
+    <filter id="soft-shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="150" cy="150" r="145" fill="url(#bg-grad)" stroke="#F0E0D0" stroke-width="2"/>
+
+  <!-- Body -->
+  <ellipse cx="150" cy="195" rx="80" ry="88" fill="url(#body-grad)" filter="url(#soft-shadow)"/>
+
+  <!-- White belly -->
+  <ellipse cx="150" cy="200" rx="40" ry="50" fill="white" opacity="0.3"/>
+
+  <!-- Sumo belt -->
+  <rect x="75" y="205" width="150" height="22" rx="11" fill="#E74C3C" opacity="0.9"/>
+  <rect x="78" y="212" width="144" height="4" rx="2" fill="white" opacity="0.2"/>
+
+  <!-- Head -->
+  <circle cx="150" cy="120" r="55" fill="url(#body-grad)" filter="url(#soft-shadow)"/>
+
+  <!-- Ears -->
+  <polygon points="105,80 115,45 130,75" fill="#6B6B7B" stroke="#525262" stroke-width="2"/>
+  <polygon points="195,80 185,45 170,75" fill="#6B6B7B" stroke="#525262" stroke-width="2"/>
+  <!-- Inner ears -->
+  <polygon points="110,78 117,52 127,75" fill="#FFB6C1" opacity="0.4"/>
+  <polygon points="190,78 183,52 173,75" fill="#FFB6C1" opacity="0.4"/>
+
+  <!-- Eyes -->
+  <ellipse cx="130" cy="115" rx="13" ry="15" fill="white"/>
+  <ellipse cx="170" cy="115" rx="13" ry="15" fill="white"/>
+  <circle cx="132" cy="113" r="8" fill="#2C3E50"/>
+  <circle cx="172" cy="113" r="8" fill="#2C3E50"/>
+  <circle cx="135" cy="109" r="3" fill="white"/>
+  <circle cx="175" cy="109" r="3" fill="white"/>
+
+  <!-- Nose -->
+  <ellipse cx="150" cy="132" rx="7" ry="5" fill="#FFB6C1"/>
+
+  <!-- Mouth -->
+  <path d="M 140 138 Q 145 144 150 138 Q 155 144 160 138" stroke="#5A4A3A" stroke-width="1.5" fill="none"/>
+
+  <!-- Whiskers -->
+  <line x1="95" y1="128" x2="125" y2="133" stroke="#5A4A3A" stroke-width="1" opacity="0.4"/>
+  <line x1="95" y1="138" x2="125" y2="136" stroke="#5A4A3A" stroke-width="1" opacity="0.4"/>
+  <line x1="175" y1="133" x2="205" y2="128" stroke="#5A4A3A" stroke-width="1" opacity="0.4"/>
+  <line x1="175" y1="136" x2="205" y2="138" stroke="#5A4A3A" stroke-width="1" opacity="0.4"/>
+
+  <!-- Paws -->
+  <ellipse cx="105" cy="258" rx="18" ry="12" fill="#6B6B7B" filter="url(#soft-shadow)"/>
+  <ellipse cx="195" cy="258" rx="18" ry="12" fill="#6B6B7B" filter="url(#soft-shadow)"/>
+
+  <!-- Character-specific extras -->
+  <!-- Lightning bolt stripe -->
+    <path d="M 145 70 L 150 85 L 143 85 L 155 100 L 148 100 L 158 70 Z" fill="#C0C0C0" opacity="0.8"/>
+
+  <!-- Name plate -->
+  <rect x="95" y="272" width="110" height="24" rx="12" fill="white" opacity="0.8" filter="url(#soft-shadow)"/>
+  <text x="150" y="289" text-anchor="middle" font-size="14" font-family="Georgia, serif" fill="#5A4A3A" font-weight="bold">Thunder</text>
+</svg>
